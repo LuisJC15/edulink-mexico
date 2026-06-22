@@ -1,0 +1,8 @@
+{
+  "name": "EduLink Mexico",
+  "description": "Plataforma integral de administración escolar para la gestión de alumnos, calificaciones, finanzas y comunicación institucional.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
